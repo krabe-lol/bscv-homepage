@@ -162,7 +162,7 @@ Sammlungen haben beliebig viele Einträge, z. B. einen pro Verein. Der technisch
 | Beschriftung | Feldname | Typ | Zweck |
 | --- | --- | --- | --- |
 | – | `title` | Text | Überschrift der Textseite |
-| – | `slug` | Slug | Adresse der Seite (impressum, datenschutz, kalender-abonnieren) |
+| – | `slug` | Slug | Adresse der Seite (impressum, datenschutz, kalender-abonnieren, lizenzantrag) |
 | – | `content` | Richtext | Inhalt der Seite |
 
 ### Veranstaltung · `events`

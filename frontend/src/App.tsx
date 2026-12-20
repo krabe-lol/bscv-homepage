@@ -56,6 +56,7 @@ function App() {
         <Route path="/galerie" element={<GalleryPage />} />
         <Route path="/kontakt" element={<ContactPage />} />
         <Route path="/kalender" element={<ContentPage slug="kalender-abonnieren" />} />
+        <Route path="/lizenzantrag" element={<ContentPage slug="lizenzantrag" />} />
         <Route path="/impressum" element={<ContentPage slug="impressum" />} />
         <Route path="/datenschutz" element={<ContentPage slug="datenschutz" />} />
         <Route path="*" element={<NotFoundPage />} />
